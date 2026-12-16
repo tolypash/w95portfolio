@@ -29,17 +29,18 @@ const initialState: {
         zIndex: 1,
         minimized: false
     }, {
-        id: 'notepad-00000',
+        id: 'notepad-readme',
         name: READ_ME.name,
         slug: 'notepad',
         openedAt: '',
         zIndex: 2,
         minimized: false,
-        sdata: { text: READ_ME.text }
+        // As if opened from its Desktop icon, so Save writes back to it.
+        sdata: { text: READ_ME.text, name: READ_ME.name, ref: '/Desktop' }
     }],
     focused: {
         zIndex: 2,
-        id: 'notepad-00000'
+        id: 'notepad-readme'
     }
 }
 

@@ -1,6 +1,7 @@
 import { makeRandomID } from "../../utils/common";
 
 import { default as defaultPrograms } from '../../programs/default';
+import { READ_ME } from '../../constants/readMe';
 
 export interface Window {
     id: string,
@@ -27,10 +28,18 @@ const initialState: {
         openedAt: '',
         zIndex: 1,
         minimized: false
+    }, {
+        id: 'notepad-00000',
+        name: READ_ME.name,
+        slug: 'notepad',
+        openedAt: '',
+        zIndex: 2,
+        minimized: false,
+        sdata: { text: READ_ME.text }
     }],
     focused: {
-        zIndex: 1,
-        id: 'aboutme-00000'
+        zIndex: 2,
+        id: 'notepad-00000'
     }
 }
 

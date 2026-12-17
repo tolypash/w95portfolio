@@ -1,4 +1,5 @@
 import { reconstructObject } from '../../utils/common';
+import { READ_ME } from '../../constants/readMe';
 
 interface IType {
     name: string,
@@ -37,6 +38,12 @@ const initialState: Directory = {
         name: 'Desktop',
         type: 'dir',
         children: [{
+            type: 'file',
+            name: READ_ME.name,
+            slug: 'notepad',
+            sdata: { text: READ_ME.text }
+        },
+        {
             type: 'file',
             name: 'Welcome',
             slug: 'notepad',

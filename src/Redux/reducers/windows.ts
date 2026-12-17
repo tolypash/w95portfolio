@@ -1,6 +1,7 @@
 import { makeRandomID } from "../../utils/common";
 
 import { default as defaultPrograms } from '../../programs/default';
+import { READ_ME } from '../../constants/readMe';
 
 export interface Window {
     id: string,
@@ -27,10 +28,19 @@ const initialState: {
         openedAt: '',
         zIndex: 1,
         minimized: false
+    }, {
+        id: 'notepad-readme',
+        name: READ_ME.name,
+        slug: 'notepad',
+        openedAt: '',
+        zIndex: 2,
+        minimized: false,
+        // As if opened from its Desktop icon, so Save writes back to it.
+        sdata: { text: READ_ME.text, name: READ_ME.name, ref: '/Desktop' }
     }],
     focused: {
-        zIndex: 1,
-        id: 'aboutme-00000'
+        zIndex: 2,
+        id: 'notepad-readme'
     }
 }
 
